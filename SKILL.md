@@ -1,15 +1,11 @@
 ---
 name: dependabot-review
 description: >
-  Reviews Dependabot dependency upgrade pull requests to assess impact, breaking changes, and merge readiness.
-  Works across ecosystems (npm, RubyGems, PyPI, Go modules, etc.). Works in two modes: (1) single-PR review
-  when the user pastes a Dependabot PR URL, and (2) audit mode that discovers every open Dependabot PR in the
-  current repo, analyzes them one by one, and produces a consolidated triage report. Use this skill whenever
-  the user pastes a Dependabot PR URL, asks to review a dependency upgrade PR, mentions a package version bump,
-  or wants to know if a Dependabot PR is safe to merge. Also trigger in audit mode when the user says things
-  like "review all open dependabot PRs", "which dependabot PRs are ready to merge", "audit our dep upgrades",
-  "go through the open dep PRs", "check dependabot", or asks for a status/report on pending dependency updates.
-  Trigger on any GitHub PR URL related to dependabot, package upgrades, or "bump" in the title.
+  Review Dependabot dependency upgrade pull requests for impact, breaking changes, and merge
+  readiness, across ecosystems (npm, RubyGems, PyPI, Go modules, and others). Two modes: one PR,
+  when the user gives a Dependabot or dependency-bump PR URL or asks whether one is safe to merge;
+  and an audit of every open Dependabot PR in the repo, when the user asks for a review, triage
+  or status of pending dependency updates.
 ---
 
 # Dependabot Dependency Upgrade Review
